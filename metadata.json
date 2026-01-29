@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Platter - Smart Kitchen Assistant",
+  "description": ""
+}
